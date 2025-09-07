@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Eben Shopping Mall</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body { background-color: #f8f9fa; }
+    .product-card img { height: 180px; object-fit: cover; }
+    .chatbot-btn {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      z-index: 1080;
+      width:60px;
+      height:60px;
+      border-radius:50%;
+      font-size:24px;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      box-shadow:0 6px 18px rgba(0,0,0,0.18);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-success">
+    <div class="container-fluid">
+      <a class="navbar-brand fw-bold" href="#">Eben Shopping Mall</a>
+      <form class="d-flex ms-auto">
+        <input class="form-control me-2" type="search" placeholder="Search products..." aria-label="Search">
+        <button class="btn btn-light">Search</button>
+      </form>
+    </div>
+  </nav>
+
+  <!-- PRODUCT GRID -->
+<div class="container py-5">
+    <h1 class="text-center mb-4">Our Products</h1>
+    <div class="row g-4">
+
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="card product-card h-100">
+          <img src="https://mesagh.com/wp-content/uploads/2025/02/WhatsApp-Image-2025-02-12-at-1.41.14-PM-600x769.jpeg" class="card-img-top" alt="Royal Aroma Rice (5kg)">
+          <div class="card-body">
+            <h6 class="card-title">Royal Aroma Rice (5kg)</h6>
+            <p class="card-text">₵95</p>
+            <button class="btn btn-success w-100">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+    
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="card product-card h-100">
+          <img src="https://www.myagricash.com/wp-content/uploads/2023/04/Uncle-Sam.jpg" class="card-img-top" alt="Uncle Sam Long Grain Rice (25kg)">
+          <div class="card-body">
+            <h6 class="card-title">Uncle Sam Long Grain Rice (25kg)</h6>
+            <p class="card-text">₵480</p>
+            <button class="btn btn-success w-100">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+    
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="card product-card h-100">
+          <img src="https://foodstuffhome.com/wp-content/uploads/2024/05/09134a_1-2.jpg" class="card-img-top" alt="Tasty Tom Tomato Paste (400g)">
+          <div class="card-body">
+            <h6 class="card-title">Tasty Tom Tomato Paste (400g)</h6>
+            <p class="card-text">₵18</p>
+            <button class="btn btn-success w-100">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+    
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="card product-card h-100">
+          <img src="https://www.maxmartonline.com/images/thumbs/0002674_gino-tomato-mix-400g_510.jpeg" class="card-img-top" alt="Gino Tomato Mix (210g)">
+          <div class="card-body">
+            <h6 class="card-title">Gino Tomato Mix (210g)</h6>
+            <p class="card-text">₵12</p>
+            <button class="btn btn-success w-100">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+    
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="card product-card h-100">
+          <img src="https://ghbasket.com/wp-content/uploads/2020/04/FRYTOL-VEGETABLE-COOKING-OIL-1L.jpg" class="card-img-top" alt="Frytol Vegetable Oil (1L)">
+          <div class="card-body">
+            <h6 class="card-title">Frytol Vegetable Oil (1L)</h6>
+            <p class="card-text">₵45</p>
+            <button class="btn btn-success w-100">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+    
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="card product-card h-100">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSF3qedhNBRCTuYybpOHFHMNDEeaROVayPDTA&s" class="card-img-top" alt="Kings Cooking Oil (5L)">
+          <div class="card-body">
+            <h6 class="card-title">Kings Cooking Oil (5L)</h6>
+            <p class="card-text">₵250</p>
+            <button class="btn btn-success w-100">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+    
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="card product-card h-100">
+          <img src="https://www.moscomart.com/wp-content/uploads/2024/01/Ideal-Milk-Original-Tin-160g-Ideal-Original-Evaporated-Milk-160g.jpg" class="card-img-top" alt="Ideal Milk (170g tin)">
+          <div class="card-body">
+            <h6 class="card-title">Ideal Milk (170g tin)</h6>
+            <p class="card-text">₵12</p>
+            <button class="btn btn-success w-100">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+    
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="card product-card h-100">
+          <img src="https://i.ebayimg.com/images/g/vN8AAeSwhA1ofuXZ/s-l1600.webp" class="card-img-top" alt="Peak Milk Powder (400g)">
+          <div class="card-body">
+            <h6 class="card-title">Peak Milk Powder (400g)</h6>
+            <p class="card-text">₵75</p>
+            <button class="btn btn-success w-100">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+    
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="card product-card h-100">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQXY9zXomsyV1VBPruIU-aITU-9PhRuviUkA&s" class="card-img-top" alt="Nescafé Classic (100g)">
+          <div class="card-body">
+            <h6 class="card-title">Nescafé Classic (100g)</h6>
+            <p class="card-text">₵58</p>
+            <button class="btn btn-success w-100">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+    
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="card product-card h-100">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5w5KIXsSfatAaJa6JF3NdxgrHmCCfsuwrvQ&s" class="card-img-top" alt="Milo Chocolate Drink (400g tin)">
+          <div class="card-body">
+            <h6 class="card-title">Milo Chocolate Drink (400g tin)</h6>
+            <p class="card-text">₵72</p>
+            <button class="btn btn-success w-100">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+    
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="card product-card h-100">
+          <img src="https://capecoastmall.com/wp-content/uploads/2023/08/Blueband1.jpg" class="card-img-top" alt="Blue Band Margarine (250g)">
+          <div class="card-body">
+            <h6 class="card-title">Blue Band Margarine (250g)</h6>
+            <p class="card-text">₵22</p>
+            <button class="btn btn-success w-100">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+    
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="card product-card h-100">
+          <img src="https://maxmartonline.com/images/thumbs/0005982_voltic-water-750ml_510.png" class="card-img-top" alt="Voltic Mineral Water (1.5L)">
+          <div class="card-body">
+            <h6 class="card-title">Voltic Mineral Water (1.5L)</h6>
+            <p class="card-text">₵6</p>
+            <button class="btn btn-success w-100">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+    
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="card product-card h-100">
+          <img src="https://melcom.com/media/catalog/product/cache/d0e1b0d5c74d14bfa9f7dd43ec52d082/d/3/d312_1a.jpg" class="card-img-top" alt="Coca-Cola (1.5L)">
+          <div class="card-body">
+            <h6 class="card-title">Coca-Cola (1.5L)</h6>
+            <p class="card-text">₵16</p>
+            <button class="btn btn-success w-100">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+    
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="card product-card h-100">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQKj6T84_frUVtPzJMoylcWfp78wffkEojilQ&s" class="card-img-top" alt="Lipton Yellow Label Tea (25 bags)">
+          <div class="card-body">
+            <h6 class="card-title">Lipton Yellow Label Tea (25 bags)</h6>
+            <p class="card-text">₵28</p>
+            <button class="btn btn-success w-100">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+    
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="card product-card h-100">
+          <img src="https://www.maxmartonline.com/images/thumbs/0006976_golden-tree-kingsbite-50g_510.jpeg" class="card-img-top" alt="Golden Tree Chocolate (50g)">
+          <div class="card-body">
+            <h6 class="card-title">Golden Tree Chocolate (50g)</h6>
+            <p class="card-text">₵15</p>
+            <button class="btn btn-success w-100">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+    
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="card product-card h-100">
+          <img src="https://melcom.com/media/catalog/product/cache/d0e1b0d5c74d14bfa9f7dd43ec52d082/x/0/x030_2.jpg" class="card-img-top" alt="Key Soap (bar)">
+          <div class="card-body">
+            <h6 class="card-title">Key Soap (bar)</h6>
+            <p class="card-text">₵10</p>
+            <button class="btn btn-success w-100">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+    
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="card product-card h-100">
+          <img src="https://ghanaprovisions.com/cdn/shop/products/omo1.jpg?v=1410486258" class="card-img-top" alt="Omo Washing Powder (1kg)">
+          <div class="card-body">
+            <h6 class="card-title">Omo Washing Powder (1kg)</h6>
+            <p class="card-text">₵38</p>
+            <button class="btn btn-success w-100">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+    
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="card product-card h-100">
+          <img src="https://melcom.com/media/catalog/product/cache/d0e1b0d5c74d14bfa9f7dd43ec52d082/n/8/n879a.jpg" class="card-img-top" alt="Ariel Washing Powder (2kg)">
+          <div class="card-body">
+            <h6 class="card-title">Ariel Washing Powder (2kg)</h6>
+            <p class="card-text">₵72</p>
+            <button class="btn btn-success w-100">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+    
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="card product-card h-100">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSC1llF5ZwAwhrapzkiGYqVMmNkZrs6CCuqwg&s" class="card-img-top" alt="Sunlight Dishwashing Liquid (750ml)">
+          <div class="card-body">
+            <h6 class="card-title">Sunlight Dishwashing Liquid (750ml)</h6>
+            <p class="card-text">₵25</p>
+            <button class="btn btn-success w-100">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+    
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="card product-card h-100">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQO7J7PwBxgwPFBm479QL_YJsTKOWlxrkM6aw&s" class="card-img-top" alt="Dettol Antiseptic (250ml)">
+          <div class="card-body">
+            <h6 class="card-title">Dettol Antiseptic (250ml)</h6>
+            <p class="card-text">₵32</p>
+            <button class="btn btn-success w-100">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+    
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="card product-card h-100">
+          <img src="https://metro-b2c.s3.ap-southeast-1.amazonaws.com/products_images_new/12624209-0-M.jpg" class="card-img-top" alt="Lifebuoy Handwash (500ml)">
+          <div class="card-body">
+            <h6 class="card-title">Lifebuoy Handwash (500ml)</h6>
+            <p class="card-text">₵28</p>
+            <button class="btn btn-success w-100">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+    
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="card product-card h-100">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7AALGWWCOm4I90C3ZkjeNkeo35HhqzA90kQ&s" class="card-img-top" alt="Harpic Toilet Cleaner (500ml)">
+          <div class="card-body">
+            <h6 class="card-title">Harpic Toilet Cleaner (500ml)</h6>
+            <p class="card-text">₵25</p>
+            <button class="btn btn-success w-100">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+    
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="card product-card h-100">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQxco_oFjEl0Dqiz5tnQ-MFaZsYtr7IEpDcg&s" class="card-img-top" alt="Morning Fresh Dishwashing Liquid (500ml)">
+          <div class="card-body">
+            <h6 class="card-title">Morning Fresh Dishwashing Liquid (500ml)</h6>
+            <p class="card-text">₵18</p>
+            <button class="btn btn-success w-100">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+    
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="card product-card h-100">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQMnyEKSMa238X87uXEN8fyagLyR2sBnJNGcA&s" class="card-img-top" alt="Vim Scouring Powder (350g)">
+          <div class="card-body">
+            <h6 class="card-title">Vim Scouring Powder (350g)</h6>
+            <p class="card-text">₵8</p>
+            <button class="btn btn-success w-100">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+    
+      <div class="col-sm-6 col-md-4 col-lg-3">
+        <div class="card product-card h-100">
+          <img src="https://images-na.ssl-images-amazon.com/images/I/41N6aqf4AOL._SL500_._AC_SL500_.jpg" class="card-img-top" alt="Softcare Tissue Roll (10 pack)">
+          <div class="card-body">
+            <h6 class="card-title">Softcare Tissue Roll (10 pack)</h6>
+            <p class="card-text">₵45</p>
+            <button class="btn btn-success w-100">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+    
+    </div>
+  </div>
+
+  <!-- FLOATING CHAT BUTTON -->
+  <!-- <button id="chatbotBtn" class="btn btn-success chatbot-btn" title="Chat with us">💬</button> -->
+
+  <!-- VOICEFLOW CHAT WIDGET -->
+  <script type="text/javascript">
+    (function(d, t) {
+        var v = d.createElement(t), s = d.getElementsByTagName(t)[0];
+        v.onload = function() {
+          window.voiceflow.chat.load({
+            verify: { projectID: '68bc5ddc34792a261adccde7' },
+            url: 'https://general-runtime.voiceflow.com',
+            versionID: 'production',
+            voice: {
+              url: "https://runtime-api.voiceflow.com"
+            }
+          });
+        }
+        v.src = "https://cdn.voiceflow.com/widget-next/bundle.mjs"; v.type = "text/javascript"; s.parentNode.insertBefore(v, s);
+    })(document, 'script');
+  </script>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
